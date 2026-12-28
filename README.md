@@ -1,1 +1,2 @@
 # Data-Compression-and-encoding-Stimulator
+The Data Compression and Encoding Simulator is an 8086 Assembly Language project designed to demonstrate basic data compression, encoding, decoding, and error detection techniques. It has six features: Character Frequency Analysis, Run-Length Encoding (RLE), Run-Length Decoding, Binary Encoding and Decoding, Parity-Based Error Detection, and File-Based Input and Output.
